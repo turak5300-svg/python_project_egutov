@@ -20,10 +20,10 @@ while type(N) != int:
         print("Неправильно ввели!")
         N = input("Введите целое число N (>0): ")
 
-result = 1.0
+k = 1.0
 i = 0
 while i < N:
-    result *= A
+    k *= A
     i += 1
 
-print(f"{A} в степени {N} = {result}")
+print(f"{A} в степени {N} = {k}")
