@@ -12,7 +12,7 @@ def shift_left_k(a, k):
         i += 1
     return b
 
-# --- ввод ---
+#  ввод
 n = int(input('Введи размер списка N: '))
 k = int(input('Введи K (1 < K < N): '))
 
