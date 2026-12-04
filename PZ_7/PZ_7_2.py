@@ -10,6 +10,6 @@ while s == ":"
 print('Исходная строка: ')
 count = 0
 for ch in s:
-    if ch.isdigit()
+    if ch.isdigit():
         count += 1
 print("оличество цифр", count)
