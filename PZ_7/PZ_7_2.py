@@ -6,7 +6,7 @@
 def get_extension(path):
     # ищем последнюю точку
     pos = path.rfind('.')
-    # если точки нет или она в конце (имя вида "file."), расширения нет
+    # если точки нет или она в конце (имя вида "file.")
     if pos == -1 or pos == len(path) - 1:
         return ''
     return path[pos + 1:]
