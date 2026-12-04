@@ -11,7 +11,7 @@ def ShiftRight3(A, B, C):
     return C, A, B
 
 
-# --- Ввод первого набора ---
+# Ввод первого набора
 def input_real(prompt):
     while True:
         try:
@@ -30,7 +30,7 @@ A2 = input_real("Введи A2: ")
 B2 = input_real("Введи B2: ")
 C2 = input_real("Введи C2: ")
 
-# --- Применение функции ---
+# Применение функции
 A1, B1, C1 = ShiftRight3(A1, B1, C1)
 A2, B2, C2 = ShiftRight3(A2, B2, C2)
 
