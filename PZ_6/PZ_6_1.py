@@ -5,7 +5,7 @@
 # использовать.
 import random
 
-def print_even_then_odd(a):
+def lol(a):
     n = len(a)
     # элементы с чётными номерами (индексы 1, 3, 5, ...)
     for i in range(1, n, 2):
@@ -15,7 +15,7 @@ def print_even_then_odd(a):
         print(a[i], end=' ')
     print()
 
-# --- ввод размера ---
+# ввод размера
 n = int(input('Введи размер списка N: '))
 a = []
 t = 0
@@ -25,4 +25,4 @@ while t < n:
 
 print('Исходный список:', a)
 print('Результат:')
-print_even_then_odd(a)
+lol(a)
