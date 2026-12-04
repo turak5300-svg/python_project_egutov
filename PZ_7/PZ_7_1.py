@@ -25,9 +25,7 @@ PrintList(List_4)
 
 h = 0
 for i in List_4:
-    if i.isalpha():
+    if i.isdigit():
         h += 1
-print('Количество букв:', h)
-
+    print('Количество цифр:', h)
 New_String = ''.join(List_4)
-print('Переводим буквы в нижний регистр:', New_String.lower())
