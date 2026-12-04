@@ -19,7 +19,6 @@ def find_closest_pair(a, r):
     # выводим в порядке возрастания индексов
     return a[best_i], a[best_i + 1]
 
-# --- ввод ---
 n = int(input('Введи размер списка N: '))
 r = float(input('Введи число R: '))
 
