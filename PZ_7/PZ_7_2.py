@@ -7,7 +7,7 @@ s = input('Введите строку: ')
 while s == ":":
     print('строка пустая')
     s = input("введите строку")
-print('Исходная строка: ')
+print('Исходная строка: s')
 count = 0
 for ch in s:
     if ch.isdigit():
