@@ -7,7 +7,6 @@
 s = input('Введи педложение на русском языке: ')
 lon = ''
 voo = ''
-
 for ch in s + " ":
     if ch.isalpha():
         voo += ch
